@@ -1,0 +1,34 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #08242b; color: #fff; font-family: Inter, system-ui, Arial, sans-serif; }
+canvas { display: block; }
+#game { position: fixed; inset: 0; pointer-events: none; }
+.panel { background: rgba(4, 19, 25, .78); border: 1px solid rgba(255,255,255,.17); border-radius: 13px; padding: 12px 15px; backdrop-filter: blur(10px); box-shadow: 0 10px 30px #0003; }
+.brand { position: absolute; top: 16px; left: 16px; display: grid; gap: 3px; text-shadow: 0 2px 12px #000; }
+.brand span, .eyebrow { color: #ffd36a; font-size: 11px; letter-spacing: .16em; font-weight: 800; }
+.brand strong { font-size: 19px; letter-spacing: .05em; }
+.mission { position: absolute; right: 16px; top: 16px; width: min(340px, calc(100vw - 32px)); }
+.mission small { color: #ffd36a; font-weight: 800; letter-spacing: .1em; }
+.mission h2 { font-size: 18px; margin: 5px 0; }
+.mission p { font-size: 13px; margin: 0 0 10px; color: #d6e2e4; }
+.progress { height: 5px; background: #ffffff2b; border-radius: 10px; overflow: hidden; }
+#progress-bar { height: 100%; width: 0; background: linear-gradient(90deg,#4bd6b1,#ffd36a); transition: width .3s; }
+#crosshair { position: absolute; top: 50%; left: 50%; width: 7px; height: 7px; border: 1px solid white; border-radius: 50%; transform: translate(-50%,-50%); opacity: .8; }
+.status { position: absolute; left: 16px; bottom: 16px; font-size: 13px; }
+.status p { margin: 5px 0 0; color: #c4d8dc; }
+.controls { position: absolute; bottom: 16px; left: 50%; transform: translateX(-50%); min-width: 280px; text-align: center; }
+.controls b { display: block; color: #ffd36a; font-size: 13px; }
+.controls small { display: block; color: #c8d8dc; margin-top: 5px; }
+.screen { position: fixed; inset: 0; display: grid; place-items: center; z-index: 5; padding: 20px; background: linear-gradient(#03131acc,#03131af0); }
+.hidden { display: none !important; }
+.dialog { max-width: 620px; text-align: center; padding: 34px; border-radius: 22px; border: 1px solid #ffffff2b; background: rgba(5,22,30,.95); box-shadow: 0 25px 80px #0009; }
+.dialog h1 { color: #ffe0a0; font-size: clamp(30px,6vw,52px); line-height: 1.03; margin: 10px 0 16px; }
+.dialog p { color: #d1e0e3; }
+.dialog .note { font-size: 11px; opacity: .7; margin-top: 18px; }
+button { border: 0; border-radius: 999px; padding: 13px 24px; margin-top: 12px; color: #17242a; font-weight: 850; background: linear-gradient(135deg,#ffd36a,#e89a37); cursor: pointer; }
+button:hover { filter: brightness(1.1); transform: translateY(-1px); }
+@media(max-width:650px) {
+  .brand strong { font-size: 14px; }
+  .mission { top: auto; bottom: 95px; width: 220px; }
+  .controls { bottom: 10px; min-width: 205px; }
+  .status { bottom: 75px; font-size: 11px; }
+}

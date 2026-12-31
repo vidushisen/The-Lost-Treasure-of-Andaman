@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08242b">
+  <title>The Lost Treasure of Andaman</title>
+</head>
+<body>
+  <div id="game">
+    <header class="brand">
+      <span>AN ANDAMAN ADVENTURE</span>
+      <strong>THE LOST TREASURE</strong>
+    </header>
+    <section class="mission panel">
+      <small id="chapter-name">CHAPTER 01</small>
+      <h2 id="mission-title">The Mysterious Island</h2>
+      <p id="mission-text">Explore the beach and find the weathered map.</p>
+      <div class="progress"><div id="progress-bar"></div></div>
+    </section>
+    <div id="crosshair"></div>
+    <section class="status panel">
+      Clues: <b id="clue-count">0</b> · Relics: <b id="relic-count">0</b>
+      <p id="environment-label">Island exploration</p>
+    </section>
+    <section class="controls panel">
+      <b id="interaction-prompt">Click Start Expedition to begin.</b>
+      <small>WASD move · Mouse look · E interact · Space jump</small>
+    </section>
+  </div>
+
+  <div id="start-screen" class="screen">
+    <div class="dialog">
+      <p class="eyebrow">A FIVE-CHAPTER ADVENTURE</p>
+      <h1>THE LOST TREASURE<br>OF ANDAMAN</h1>
+      <p>Explore a tropical island, dive into its lagoon, uncover forgotten ruins and follow the clues to a legendary treasure.</p>
+      <button id="start-button">START EXPEDITION</button>
+      <p class="note">Prototype build · Internet connection required for the Three.js package.</p>
+    </div>
+  </div>
+
+  <div id="finish-screen" class="screen hidden">
+    <div class="dialog">
+      <p class="eyebrow">EXPEDITION COMPLETE</p>
+      <h1>THE SECRET IS YOURS</h1>
+      <p>You discovered the legendary treasure and completed the Andaman expedition.</p>
+      <button id="restart-button">PLAY AGAIN</button>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
